@@ -1,6 +1,6 @@
 services:
   documenso:
-    image: documenso/documenso:v2.14.0
+    image: documenso/documenso:v2.14.0@sha256:f1043654ffd88edffa6ba5b2bbda2897723fc5e9ae06f56c1fe514ee2b567f05
     env_file:
       - .env
     volumes:
@@ -23,7 +23,7 @@ services:
           cpus: '1'
 
   postgres:
-    image: postgres:16
+    image: postgres:16@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a
     env_file:
       - .env
     volumes:
