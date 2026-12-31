@@ -1,6 +1,6 @@
 services:
   documenso:
-    image: documenso/documenso:v2.14.0
+    image: documenso/documenso:v2.23.1@sha256:0a3221a7075fd88f029bfb132c1bf863f70cc8b2c2302535b983b6b47eca52c2
     env_file:
       - .env
     volumes:
