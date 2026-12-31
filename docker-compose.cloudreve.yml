@@ -1,6 +1,6 @@
 services:
   cloudreve:
-    image: cloudreve/cloudreve:4.17.0
+    image: cloudreve/cloudreve:4.20.0@sha256:a71c51548f8c6795cd4d9a7a069768a3ffccf7494003bd05594f683a25232deb
     env_file:
       - .env
     volumes:
